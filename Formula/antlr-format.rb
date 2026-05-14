@@ -1,8 +1,8 @@
 class AntlrFormat < Formula
   desc "Format ANTLR grammar files"
   homepage "https://github.com/jimidle/antlr-format"
-  url "https://github.com/jimidle/antlr-format/releases/download/v1.0.1/antlr-format-cli-1.0.1.tar.gz"
-  sha256 "d40260680e86880a3736273ea10613f677f8b54bcce88249737448342f07a444"
+  url "https://github.com/jimidle/antlr-format/releases/download/v1.0.2/antlr-format-cli-1.0.2.tar.gz"
+  sha256 "03fdf17f2ba7edb2f68e710695a145096394fc475de71bbefa5c1b2346fa5335"
   license "Apache-2.0"
   depends_on "openjdk@21"
 
