@@ -1,10 +1,17 @@
-# Jimidle Antlr-format
+# Homebrew tap for antlr-format
 
-## How do I install these formulae?
+## Install
 
-`brew install jimidle/antlr-format/<formula>`
+```bash
+brew install jimidle/antlr-format/antlr-format
+```
 
-Or `brew tap jimidle/antlr-format` and then `brew install <formula>`.
+Or tap first and then install:
+
+```bash
+brew tap jimidle/antlr-format
+brew install antlr-format
+```
 
 Or, in a `brew bundle` `Brewfile`:
 
@@ -13,6 +20,12 @@ tap "jimidle/antlr-format"
 brew "<formula>"
 ```
 
+## What this tap provides
+
+- `antlr-format` – CLI distribution for formatting ANTLR grammar files
+
+The formula installs the packaged launcher script, shaded CLI jar, and shell completions for Bash, Zsh, and Fish.
+
 ## Documentation
 
-`brew help`, `man brew` or check [Homebrew's documentation](https://docs.brew.sh).
+See [Homebrew's documentation](https://docs.brew.sh) for general Homebrew usage.
